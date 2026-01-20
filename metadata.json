@@ -1,0 +1,7 @@
+{
+  "name": "Wingo Lottery Pro",
+  "description": "A world-class betting application featuring Wingo (1, 3, 5, 10 min), VIP systems, wallet management, and an admin dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
